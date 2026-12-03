@@ -1,0 +1,14 @@
+{
+ "theme": {"size": [1080, 1350], "bg": "#101418", "fg": "#F2EFE6", "accent": "#FF7A45", "muted": "#8A94A0",
+           "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "font_bold": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+           "margin": 96, "handle": "@learning-in-public"},
+ "slides": [
+  {"kind": "hook", "title": "Your error message is trying to help you.", "body": "5 habits that turned stack traces from scary to useful."},
+  {"kind": "point", "title": "Read the last line first", "body": "The final line names the exception. Everything above it is the path the code took to get there."},
+  {"kind": "point", "title": "Find your own file", "body": "Skip library frames. The first line that points at code you wrote is usually where to look."},
+  {"kind": "point", "title": "Reproduce it small", "body": "Cut the failing input down until the bug still happens with the fewest moving parts."},
+  {"kind": "point", "title": "Change one thing", "body": "One edit, one rerun. If you change three things you won't know which one fixed it."},
+  {"kind": "point", "title": "Write down the fix", "body": "A two-line note today saves an hour the next time the same error shows up."},
+  {"kind": "cta", "title": "Save this for your next red screen.", "body": "Which habit do you already use?"}
+ ]
+}

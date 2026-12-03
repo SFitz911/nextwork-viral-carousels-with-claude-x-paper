@@ -1,0 +1,6 @@
+$ /workspace/nextwork-portfolio/.venv/bin/python carousel.py deck.json /tmp/carousel-verify && /workspace/nextwork-portfolio/.venv/bin/python -m pytest -q -p no:cacheprovider tests 2>&1 | tail -1 | grep -q '3 passed' && echo CAROUSEL OK
+
+rendered 7 slides
+CAROUSEL OK
+
+[exit code 0]
